@@ -6,7 +6,7 @@
 
 **my stats**
 - **2.4k** stars across repos
-- **511** commits this year
+- **512** commits this year
 - **37** total pull requests
 - **222** total issues
 - **4** repos contributed to
@@ -23,6 +23,6 @@ C++             ▓░░░░░░░░░ 6.17%
 TypeScript      ▓░░░░░░░░░ 5.52%
 ```
 
-_Last updated 2026-12-01 15:24:46 UTC_
+_Last updated 2026-12-02 21:02:00 UTC_
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ptrpaws&color=grey&base=35291)
